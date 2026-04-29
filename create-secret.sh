@@ -14,16 +14,16 @@
 # placeholder values in place. Only change them locally.
 # ============================================================
 
-MARIADB_ROOT_PASSWORD="YOUR_ROOT_PASSWORD"
+MARIADB_ROOT_PASSWORD="Nolawe123$"
 MARIADB_DATABASE="ticketdb"
 MARIADB_USER="flaskuser"
-MARIADB_PASSWORD="YOUR_PASSWORD"
+MARIADB_PASSWORD="Nolawe123$"
 
 # These mirror the values above for the Flask app
 DB_HOST="db"
 DB_NAME="ticketdb"
 DB_USER="flaskuser"
-DB_PASSWORD="YOUR_PASSWORD"
+DB_PASSWORD="Nolawe123$"
 
 # ============================================================
 # Do not edit below this line
